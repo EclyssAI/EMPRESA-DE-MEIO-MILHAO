@@ -1,0 +1,29 @@
+name: Gerar boletim
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 10 * * *' # 07h17 em São Paulo (UTC−3)
+
+permissions:
+  contents: read
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Obter código do repositório
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Gerar HTML do boletim
+        run: python3 boletim.py --output boletim.html
+
+      - name: Guardar boletim como artefato
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: boletim
+          path: boletim.html
+          if-no-files-found: error
