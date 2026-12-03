@@ -1,5 +1,11 @@
 # Boletim de versões Python
 
+[Leia a edição pública mais recente](boletim/atual.md) para ver quais versões de Django, FastAPI e Pydantic saíram nos últimos 30 dias. Para acompanhar novos lançamentos no seu leitor, [assine o feed RSS](https://raw.githubusercontent.com/EclyssAI/EMPRESA-DE-MEIO-MILHAO/main/boletim/feed.xml).
+
+Se a sua equipe usa `django==5.2.18`, o kit de revisão compara essa versão com a mais recente da série 5.2 e gera um CSV. Você pode incluir até 30 dependências públicas por revisão. [Comprar o kit de revisão Python por US$ 29 na Gumroad](https://eclyssio.gumroad.com/l/oejrwt?utm_source=github&utm_medium=readme&utm_campaign=revisao-python).
+
+## Gere seu próprio boletim
+
 Gere um relatório HTML em português para a reunião de manutenção da sua equipe. Ele compara dois períodos consecutivos de 30 dias e traz links diretos para as versões recentes dos pacotes que você acompanha. O relatório pode ser aberto offline. A geração consulta o PyPI pela internet.
 
 ## Primeira edição

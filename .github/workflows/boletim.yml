@@ -6,7 +6,11 @@ on:
     - cron: '17 10 * * *' # 07h17 em São Paulo (UTC−3)
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: boletim-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   gerar:
@@ -16,10 +20,10 @@ jobs:
       - name: Obter código do repositório
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          persist-credentials: false
+          ref: ${{ github.ref_name }}
 
       - name: Gerar HTML do boletim
-        run: python3 boletim.py --output boletim.html
+        run: python3 boletim.py --output boletim.html --markdown boletim/atual.md --rss boletim/feed.xml
 
       - name: Guardar boletim como artefato
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -27,3 +31,15 @@ jobs:
           name: boletim
           path: boletim.html
           if-no-files-found: error
+
+      - name: Publicar a edição e o feed
+        if: github.ref_name == github.event.repository.default_branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- boletim/atual.md boletim/feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza boletim de versões Python"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
