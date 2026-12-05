@@ -1,17 +1,18 @@
 # Boletim de versões Python
 
-Edição de 04/12/2026 às 19:13:17 UTC.
+Edição de 05/12/2026 às 18:49:01 UTC.
 
 Os projetos acompanhados publicaram **18 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 39 | 13 | -26 |
-| [Django](https://pypi.org/pypi/django/json) | 6 | 3 | -3 |
-| [Pydantic](https://pypi.org/pypi/pydantic/json) | 4 | 2 | -2 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 39 | 14 | -25 |
+| [Django](https://pypi.org/pypi/django/json) | 3 | 3 | +0 |
+| [Pydantic](https://pypi.org/pypi/pydantic/json) | 5 | 1 | -4 |
 
 ## Publicações recentes
 
+- [FastAPI 0.165.2](https://pypi.org/project/fastapi/0.165.2/) · 05/12/2026 às 12:53:14 UTC
 - [FastAPI 0.165.1](https://pypi.org/project/fastapi/0.165.1/) · 03/12/2026 às 13:11:38 UTC
 - [Django 5.2.20](https://pypi.org/project/django/5.2.20/) · 02/12/2026 às 12:55:05 UTC
 - [Django 6.0.11](https://pypi.org/project/django/6.0.11/) · 02/12/2026 às 12:54:43 UTC
@@ -23,12 +24,11 @@ Os projetos acompanhados publicaram **18 versões estáveis** nos últimos 30 di
 - [FastAPI 0.163.1](https://pypi.org/project/fastapi/0.163.1/) · 15/11/2026 às 09:51:29 UTC
 - [FastAPI 0.163.0](https://pypi.org/project/fastapi/0.163.0/) · 14/11/2026 às 16:53:14 UTC
 - [FastAPI 0.162.7](https://pypi.org/project/fastapi/0.162.7/) · 13/11/2026 às 17:47:16 UTC
-- [FastAPI 0.162.6](https://pypi.org/project/fastapi/0.162.6/) · 13/11/2026 às 13:36:38 UTC
 
 ## Períodos e fonte
 
-- Janela anterior de 05/10/2026 às 19:13:17 UTC até 04/11/2026 às 19:13:17 UTC.
-- Janela atual de 04/11/2026 às 19:13:17 UTC até 04/12/2026 às 19:13:17 UTC.
+- Janela anterior de 06/10/2026 às 18:49:01 UTC até 05/11/2026 às 18:49:01 UTC.
+- Janela atual de 05/11/2026 às 18:49:01 UTC até 05/12/2026 às 18:49:01 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
