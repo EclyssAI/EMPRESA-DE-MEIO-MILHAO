@@ -1,14 +1,14 @@
 # Boletim de versões Python
 
-Edição de 06/12/2026 às 18:46:24 UTC.
+Edição de 07/12/2026 às 23:53:07 UTC.
 
-Os projetos acompanhados publicaram **18 versões estáveis** nos últimos 30 dias.
+Os projetos acompanhados publicaram **16 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 39 | 14 | -25 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 38 | 12 | -26 |
 | [Django](https://pypi.org/pypi/django/json) | 3 | 3 | +0 |
-| [Pydantic](https://pypi.org/pypi/pydantic/json) | 5 | 1 | -4 |
+| [Pydantic](https://pypi.org/pypi/pydantic/json) | 4 | 1 | -3 |
 
 ## Publicações recentes
 
@@ -27,8 +27,8 @@ Os projetos acompanhados publicaram **18 versões estáveis** nos últimos 30 di
 
 ## Períodos e fonte
 
-- Janela anterior de 07/10/2026 às 18:46:24 UTC até 06/11/2026 às 18:46:24 UTC.
-- Janela atual de 06/11/2026 às 18:46:24 UTC até 06/12/2026 às 18:46:24 UTC.
+- Janela anterior de 08/10/2026 às 23:53:07 UTC até 07/11/2026 às 23:53:07 UTC.
+- Janela atual de 07/11/2026 às 23:53:07 UTC até 07/12/2026 às 23:53:07 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
