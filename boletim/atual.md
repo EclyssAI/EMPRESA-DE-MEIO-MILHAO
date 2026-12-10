@@ -1,17 +1,18 @@
 # Boletim de versões Python
 
-Edição de 08/12/2026 às 21:58:10 UTC.
+Edição de 10/12/2026 às 00:58:15 UTC.
 
-Os projetos acompanhados publicaram **16 versões estáveis** nos últimos 30 dias.
+Os projetos acompanhados publicaram **17 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 38 | 12 | -26 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 38 | 13 | -25 |
 | [Django](https://pypi.org/pypi/django/json) | 3 | 3 | +0 |
 | [Pydantic](https://pypi.org/pypi/pydantic/json) | 4 | 1 | -3 |
 
 ## Publicações recentes
 
+- [FastAPI 0.166.0](https://pypi.org/project/fastapi/0.166.0/) · 09/12/2026 às 00:21:13 UTC
 - [FastAPI 0.165.2](https://pypi.org/project/fastapi/0.165.2/) · 05/12/2026 às 12:53:14 UTC
 - [FastAPI 0.165.1](https://pypi.org/project/fastapi/0.165.1/) · 03/12/2026 às 13:11:38 UTC
 - [Django 5.2.20](https://pypi.org/project/django/5.2.20/) · 02/12/2026 às 12:55:05 UTC
@@ -23,12 +24,11 @@ Os projetos acompanhados publicaram **16 versões estáveis** nos últimos 30 di
 - [FastAPI 0.163.2](https://pypi.org/project/fastapi/0.163.2/) · 17/11/2026 às 18:29:02 UTC
 - [FastAPI 0.163.1](https://pypi.org/project/fastapi/0.163.1/) · 15/11/2026 às 09:51:29 UTC
 - [FastAPI 0.163.0](https://pypi.org/project/fastapi/0.163.0/) · 14/11/2026 às 16:53:14 UTC
-- [FastAPI 0.162.7](https://pypi.org/project/fastapi/0.162.7/) · 13/11/2026 às 17:47:16 UTC
 
 ## Períodos e fonte
 
-- Janela anterior de 09/10/2026 às 21:58:10 UTC até 08/11/2026 às 21:58:10 UTC.
-- Janela atual de 08/11/2026 às 21:58:10 UTC até 08/12/2026 às 21:58:10 UTC.
+- Janela anterior de 11/10/2026 às 00:58:15 UTC até 10/11/2026 às 00:58:15 UTC.
+- Janela atual de 10/11/2026 às 00:58:15 UTC até 10/12/2026 às 00:58:15 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
