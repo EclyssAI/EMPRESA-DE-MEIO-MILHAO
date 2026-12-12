@@ -1,17 +1,18 @@
 # Boletim de versões Python
 
-Edição de 11/12/2026 às 03:37:09 UTC.
+Edição de 12/12/2026 às 03:28:17 UTC.
 
 Os projetos acompanhados publicaram **16 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 40 | 12 | -28 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 41 | 12 | -29 |
 | [Django](https://pypi.org/pypi/django/json) | 3 | 3 | +0 |
 | [Pydantic](https://pypi.org/pypi/pydantic/json) | 3 | 1 | -2 |
 
 ## Publicações recentes
 
+- [FastAPI 0.168.0](https://pypi.org/project/fastapi/0.168.0/) · 11/12/2026 às 22:46:15 UTC
 - [FastAPI 0.167.0](https://pypi.org/project/fastapi/0.167.0/) · 10/12/2026 às 18:07:17 UTC
 - [FastAPI 0.166.0](https://pypi.org/project/fastapi/0.166.0/) · 09/12/2026 às 00:21:13 UTC
 - [FastAPI 0.165.2](https://pypi.org/project/fastapi/0.165.2/) · 05/12/2026 às 12:53:14 UTC
@@ -23,12 +24,11 @@ Os projetos acompanhados publicaram **16 versões estáveis** nos últimos 30 di
 - [FastAPI 0.165.0](https://pypi.org/project/fastapi/0.165.0/) · 18/11/2026 às 19:15:35 UTC
 - [FastAPI 0.164.0](https://pypi.org/project/fastapi/0.164.0/) · 18/11/2026 às 13:09:07 UTC
 - [FastAPI 0.163.2](https://pypi.org/project/fastapi/0.163.2/) · 17/11/2026 às 18:29:02 UTC
-- [FastAPI 0.163.1](https://pypi.org/project/fastapi/0.163.1/) · 15/11/2026 às 09:51:29 UTC
 
 ## Períodos e fonte
 
-- Janela anterior de 12/10/2026 às 03:37:09 UTC até 11/11/2026 às 03:37:09 UTC.
-- Janela atual de 11/11/2026 às 03:37:09 UTC até 11/12/2026 às 03:37:09 UTC.
+- Janela anterior de 13/10/2026 às 03:28:17 UTC até 12/11/2026 às 03:28:17 UTC.
+- Janela atual de 12/11/2026 às 03:28:17 UTC até 12/12/2026 às 03:28:17 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
