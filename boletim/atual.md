@@ -1,6 +1,6 @@
 # Boletim de versões Python
 
-Edição de 16/12/2026 às 04:46:50 UTC.
+Edição de 16/12/2026 às 19:57:17 UTC.
 
 Os projetos acompanhados publicaram **13 versões estáveis** nos últimos 30 dias.
 
@@ -27,8 +27,8 @@ Os projetos acompanhados publicaram **13 versões estáveis** nos últimos 30 di
 
 ## Períodos e fonte
 
-- Janela anterior de 17/10/2026 às 04:46:50 UTC até 16/11/2026 às 04:46:50 UTC.
-- Janela atual de 16/11/2026 às 04:46:50 UTC até 16/12/2026 às 04:46:50 UTC.
+- Janela anterior de 17/10/2026 às 19:57:17 UTC até 16/11/2026 às 19:57:17 UTC.
+- Janela atual de 16/11/2026 às 19:57:17 UTC até 16/12/2026 às 19:57:17 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
