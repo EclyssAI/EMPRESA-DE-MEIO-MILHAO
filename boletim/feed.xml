@@ -5,6 +5,13 @@
     <description>Versões estáveis recentes publicadas no PyPI.</description>
     <language>pt-BR</language>
     <item>
+      <title>FastAPI 0.168.2</title>
+      <link>https://pypi.org/project/fastapi/0.168.2/</link>
+      <guid isPermaLink="true">https://pypi.org/project/fastapi/0.168.2/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:18:24 GMT</pubDate>
+      <description>Nova versão estável. &lt;a href="https://github.com/EclyssAI/EMPRESA-DE-MEIO-MILHAO/blob/main/boletim/atual.md"&gt;Ler o boletim completo&lt;/a&gt;.</description>
+    </item>
+    <item>
       <title>FastAPI 0.168.1</title>
       <link>https://pypi.org/project/fastapi/0.168.1/</link>
       <guid isPermaLink="true">https://pypi.org/project/fastapi/0.168.1/</guid>
@@ -79,13 +86,6 @@
       <link>https://pypi.org/project/fastapi/0.165.0/</link>
       <guid isPermaLink="true">https://pypi.org/project/fastapi/0.165.0/</guid>
       <pubDate>Wed, 18 Nov 2026 19:15:35 GMT</pubDate>
-      <description>Nova versão estável. &lt;a href="https://github.com/EclyssAI/EMPRESA-DE-MEIO-MILHAO/blob/main/boletim/atual.md"&gt;Ler o boletim completo&lt;/a&gt;.</description>
-    </item>
-    <item>
-      <title>FastAPI 0.164.0</title>
-      <link>https://pypi.org/project/fastapi/0.164.0/</link>
-      <guid isPermaLink="true">https://pypi.org/project/fastapi/0.164.0/</guid>
-      <pubDate>Wed, 18 Nov 2026 13:09:07 GMT</pubDate>
       <description>Nova versão estável. &lt;a href="https://github.com/EclyssAI/EMPRESA-DE-MEIO-MILHAO/blob/main/boletim/atual.md"&gt;Ler o boletim completo&lt;/a&gt;.</description>
     </item>
   </channel>

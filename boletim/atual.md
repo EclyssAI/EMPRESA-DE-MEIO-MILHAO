@@ -1,17 +1,18 @@
 # Boletim de versões Python
 
-Edição de 16/12/2026 às 19:57:17 UTC.
+Edição de 17/12/2026 às 16:40:56 UTC.
 
-Os projetos acompanhados publicaram **13 versões estáveis** nos últimos 30 dias.
+Os projetos acompanhados publicaram **14 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 42 | 9 | -33 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 37 | 10 | -27 |
 | [Django](https://pypi.org/pypi/django/json) | 3 | 3 | +0 |
 | [Pydantic](https://pypi.org/pypi/pydantic/json) | 3 | 1 | -2 |
 
 ## Publicações recentes
 
+- [FastAPI 0.168.2](https://pypi.org/project/fastapi/0.168.2/) · 17/12/2026 às 15:18:24 UTC
 - [FastAPI 0.168.1](https://pypi.org/project/fastapi/0.168.1/) · 14/12/2026 às 18:08:46 UTC
 - [FastAPI 0.168.0](https://pypi.org/project/fastapi/0.168.0/) · 11/12/2026 às 22:46:15 UTC
 - [FastAPI 0.167.0](https://pypi.org/project/fastapi/0.167.0/) · 10/12/2026 às 18:07:17 UTC
@@ -23,12 +24,11 @@ Os projetos acompanhados publicaram **13 versões estáveis** nos últimos 30 di
 - [Django 6.1.4](https://pypi.org/project/django/6.1.4/) · 02/12/2026 às 12:54:11 UTC
 - [Pydantic 2.14.4](https://pypi.org/project/pydantic/2.14.4/) · 19/11/2026 às 12:57:37 UTC
 - [FastAPI 0.165.0](https://pypi.org/project/fastapi/0.165.0/) · 18/11/2026 às 19:15:35 UTC
-- [FastAPI 0.164.0](https://pypi.org/project/fastapi/0.164.0/) · 18/11/2026 às 13:09:07 UTC
 
 ## Períodos e fonte
 
-- Janela anterior de 17/10/2026 às 19:57:17 UTC até 16/11/2026 às 19:57:17 UTC.
-- Janela atual de 16/11/2026 às 19:57:17 UTC até 16/12/2026 às 19:57:17 UTC.
+- Janela anterior de 18/10/2026 às 16:40:56 UTC até 17/11/2026 às 16:40:56 UTC.
+- Janela atual de 17/11/2026 às 16:40:56 UTC até 17/12/2026 às 16:40:56 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
