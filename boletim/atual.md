@@ -1,17 +1,18 @@
 # Boletim de versões Python
 
-Edição de 24/12/2026 às 17:20:01 UTC.
+Edição de 25/12/2026 às 17:15:46 UTC.
 
-Os projetos acompanhados publicaram **12 versões estáveis** nos últimos 30 dias.
+Os projetos acompanhados publicaram **13 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 12 | 9 | -3 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 12 | 10 | -2 |
 | [Django](https://pypi.org/pypi/django/json) | 3 | 3 | +0 |
 | [Pydantic](https://pypi.org/pypi/pydantic/json) | 4 | 0 | -4 |
 
 ## Publicações recentes
 
+- [FastAPI 0.168.5](https://pypi.org/project/fastapi/0.168.5/) · 25/12/2026 às 15:27:13 UTC
 - [FastAPI 0.168.4](https://pypi.org/project/fastapi/0.168.4/) · 21/12/2026 às 14:34:55 UTC
 - [FastAPI 0.168.3](https://pypi.org/project/fastapi/0.168.3/) · 17/12/2026 às 21:44:05 UTC
 - [FastAPI 0.168.2](https://pypi.org/project/fastapi/0.168.2/) · 17/12/2026 às 15:18:24 UTC
@@ -23,12 +24,11 @@ Os projetos acompanhados publicaram **12 versões estáveis** nos últimos 30 di
 - [FastAPI 0.165.1](https://pypi.org/project/fastapi/0.165.1/) · 03/12/2026 às 13:11:38 UTC
 - [Django 5.2.20](https://pypi.org/project/django/5.2.20/) · 02/12/2026 às 12:55:05 UTC
 - [Django 6.0.11](https://pypi.org/project/django/6.0.11/) · 02/12/2026 às 12:54:43 UTC
-- [Django 6.1.4](https://pypi.org/project/django/6.1.4/) · 02/12/2026 às 12:54:11 UTC
 
 ## Períodos e fonte
 
-- Janela anterior de 25/10/2026 às 17:20:01 UTC até 24/11/2026 às 17:20:01 UTC.
-- Janela atual de 24/11/2026 às 17:20:01 UTC até 24/12/2026 às 17:20:01 UTC.
+- Janela anterior de 26/10/2026 às 17:15:46 UTC até 25/11/2026 às 17:15:46 UTC.
+- Janela atual de 25/11/2026 às 17:15:46 UTC até 25/12/2026 às 17:15:46 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 

@@ -5,6 +5,13 @@
     <description>Versões estáveis recentes publicadas no PyPI.</description>
     <language>pt-BR</language>
     <item>
+      <title>FastAPI 0.168.5</title>
+      <link>https://pypi.org/project/fastapi/0.168.5/</link>
+      <guid isPermaLink="true">https://pypi.org/project/fastapi/0.168.5/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:27:13 GMT</pubDate>
+      <description>Nova versão estável. &lt;a href="https://github.com/EclyssAI/EMPRESA-DE-MEIO-MILHAO/blob/main/boletim/atual.md"&gt;Ler o boletim completo&lt;/a&gt;.</description>
+    </item>
+    <item>
       <title>FastAPI 0.168.4</title>
       <link>https://pypi.org/project/fastapi/0.168.4/</link>
       <guid isPermaLink="true">https://pypi.org/project/fastapi/0.168.4/</guid>
@@ -79,13 +86,6 @@
       <link>https://pypi.org/project/django/6.0.11/</link>
       <guid isPermaLink="true">https://pypi.org/project/django/6.0.11/</guid>
       <pubDate>Wed, 02 Dec 2026 12:54:43 GMT</pubDate>
-      <description>Nova versão estável. &lt;a href="https://github.com/EclyssAI/EMPRESA-DE-MEIO-MILHAO/blob/main/boletim/atual.md"&gt;Ler o boletim completo&lt;/a&gt;.</description>
-    </item>
-    <item>
-      <title>Django 6.1.4</title>
-      <link>https://pypi.org/project/django/6.1.4/</link>
-      <guid isPermaLink="true">https://pypi.org/project/django/6.1.4/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:54:11 GMT</pubDate>
       <description>Nova versão estável. &lt;a href="https://github.com/EclyssAI/EMPRESA-DE-MEIO-MILHAO/blob/main/boletim/atual.md"&gt;Ler o boletim completo&lt;/a&gt;.</description>
     </item>
   </channel>
