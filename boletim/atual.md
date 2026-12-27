@@ -1,17 +1,18 @@
 # Boletim de versões Python
 
-Edição de 26/12/2026 às 16:28:42 UTC.
+Edição de 27/12/2026 às 16:59:40 UTC.
 
-Os projetos acompanhados publicaram **13 versões estáveis** nos últimos 30 dias.
+Os projetos acompanhados publicaram **14 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 12 | 10 | -2 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 12 | 11 | -1 |
 | [Django](https://pypi.org/pypi/django/json) | 3 | 3 | +0 |
 | [Pydantic](https://pypi.org/pypi/pydantic/json) | 4 | 0 | -4 |
 
 ## Publicações recentes
 
+- [FastAPI 0.169.0](https://pypi.org/project/fastapi/0.169.0/) · 27/12/2026 às 12:55:13 UTC
 - [FastAPI 0.168.5](https://pypi.org/project/fastapi/0.168.5/) · 25/12/2026 às 15:27:13 UTC
 - [FastAPI 0.168.4](https://pypi.org/project/fastapi/0.168.4/) · 21/12/2026 às 14:34:55 UTC
 - [FastAPI 0.168.3](https://pypi.org/project/fastapi/0.168.3/) · 17/12/2026 às 21:44:05 UTC
@@ -23,12 +24,11 @@ Os projetos acompanhados publicaram **13 versões estáveis** nos últimos 30 di
 - [FastAPI 0.165.2](https://pypi.org/project/fastapi/0.165.2/) · 05/12/2026 às 12:53:14 UTC
 - [FastAPI 0.165.1](https://pypi.org/project/fastapi/0.165.1/) · 03/12/2026 às 13:11:38 UTC
 - [Django 5.2.20](https://pypi.org/project/django/5.2.20/) · 02/12/2026 às 12:55:05 UTC
-- [Django 6.0.11](https://pypi.org/project/django/6.0.11/) · 02/12/2026 às 12:54:43 UTC
 
 ## Períodos e fonte
 
-- Janela anterior de 27/10/2026 às 16:28:42 UTC até 26/11/2026 às 16:28:42 UTC.
-- Janela atual de 26/11/2026 às 16:28:42 UTC até 26/12/2026 às 16:28:42 UTC.
+- Janela anterior de 28/10/2026 às 16:59:40 UTC até 27/11/2026 às 16:59:40 UTC.
+- Janela atual de 27/11/2026 às 16:59:40 UTC até 27/12/2026 às 16:59:40 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
