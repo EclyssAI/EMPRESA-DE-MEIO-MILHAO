@@ -1,17 +1,18 @@
 # Boletim de versões Python
 
-Edição de 01/01/2027 às 18:18:23 UTC.
+Edição de 02/01/2027 às 16:57:32 UTC.
 
 Os projetos acompanhados publicaram **22 versões estáveis** nos últimos 30 dias.
 
 | Projeto | 30 dias anteriores | Últimos 30 dias | Diferença |
 | --- | ---: | ---: | ---: |
-| [FastAPI](https://pypi.org/pypi/fastapi/json) | 12 | 22 | +10 |
-| [Django](https://pypi.org/pypi/django/json) | 6 | 0 | -6 |
+| [FastAPI](https://pypi.org/pypi/fastapi/json) | 13 | 22 | +9 |
+| [Django](https://pypi.org/pypi/django/json) | 3 | 0 | -3 |
 | [Pydantic](https://pypi.org/pypi/pydantic/json) | 2 | 0 | -2 |
 
 ## Publicações recentes
 
+- [FastAPI 0.170.10](https://pypi.org/project/fastapi/0.170.10/) · 02/01/2027 às 13:39:31 UTC
 - [FastAPI 0.170.9](https://pypi.org/project/fastapi/0.170.9/) · 31/12/2026 às 15:00:24 UTC
 - [FastAPI 0.170.8](https://pypi.org/project/fastapi/0.170.8/) · 30/12/2026 às 18:54:22 UTC
 - [FastAPI 0.170.7](https://pypi.org/project/fastapi/0.170.7/) · 30/12/2026 às 16:13:58 UTC
@@ -23,12 +24,11 @@ Os projetos acompanhados publicaram **22 versões estáveis** nos últimos 30 di
 - [FastAPI 0.170.1](https://pypi.org/project/fastapi/0.170.1/) · 28/12/2026 às 18:23:02 UTC
 - [FastAPI 0.170.0](https://pypi.org/project/fastapi/0.170.0/) · 28/12/2026 às 17:04:02 UTC
 - [FastAPI 0.169.1](https://pypi.org/project/fastapi/0.169.1/) · 27/12/2026 às 20:44:33 UTC
-- [FastAPI 0.169.0](https://pypi.org/project/fastapi/0.169.0/) · 27/12/2026 às 12:55:13 UTC
 
 ## Períodos e fonte
 
-- Janela anterior de 02/11/2026 às 18:18:23 UTC até 02/12/2026 às 18:18:23 UTC.
-- Janela atual de 02/12/2026 às 18:18:23 UTC até 01/01/2027 às 18:18:23 UTC.
+- Janela anterior de 03/11/2026 às 16:57:32 UTC até 03/12/2026 às 16:57:32 UTC.
+- Janela atual de 03/12/2026 às 16:57:32 UTC até 02/01/2027 às 16:57:32 UTC.
 
 Cada janela inclui o início e exclui o fim. Cada versão estável conta uma vez, na data do primeiro arquivo disponível que o mantenedor não retirou de circulação no PyPI. A lista destaca até 12 publicações da janela atual.
 
